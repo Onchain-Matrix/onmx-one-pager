@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Onchain Matrix · ONMX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Inter, system-ui, sans-serif;
+    background: #fafafa;
+    color: #0f172a;
+    line-height: 1.55;
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.1rem 2.5rem;
+    border-bottom: 1px solid #e5e7eb;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  .logo { height: 48px; width: auto; }
+  .nav a { color: #475569; text-decoration: none; font-size: 0.8rem; font-weight: 500; }
+  .nav a:hover { color: #0f172a; }
+
+  .hero {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 5rem 1.5rem 3rem;
+  }
+  .eyebrow {
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #7c3aed;
+    margin-bottom: 0.75rem;
+  }
+  .hero h1 {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: clamp(2.3rem, 5.5vw, 3.1rem);
+    font-weight: 600;
+    letter-spacing: -0.025em;
+    line-height: 1.08;
+    margin-bottom: 0.9rem;
+  }
+  .hero p {
+    color: #475569;
+    font-size: 1.08rem;
+    max-width: 520px;
+  }
+
+  .quote-block {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem;
+    border-top: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+  }
+  .quote {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.65rem;
+    font-weight: 500;
+    line-height: 1.3;
+  }
+  .quote-attr { font-size: 0.75rem; color: #64748b; margin-top: 0.5rem; }
+
+  .section {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 2.75rem 1.5rem;
+  }
+  .section h2 {
+    font-family: "Source Serif 4", Georgia, serif;
+    font-size: 1.45rem;
+    font-weight: 600;
+    margin-bottom: 0.55rem;
+  }
+  .section p { color: #475569; margin-bottom: 1rem; }
+  .section p:last-child { margin-bottom: 0; }
+  .section ul {
+    color: #475569;
+    margin: 0.5rem 0 1rem 1.1rem;
+  }
+  .section li { margin-bottom: 0.45rem; }
+
+  .cta {
+    display: inline-block;
+    background: #0f172a;
+    color: #0f172a;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 0.7rem 1.4rem;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    margin-top: 0.75rem;
+  }
+  .cta:hover { background: #1e293b; }
+
+  .footer {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 2.75rem 1.5rem 2.25rem;
+    border-top: 1px solid #e5e7eb;
+    text-align: center;
+  }
+  .footer .note { font-size: 0.7rem; color: #64748b; margin: 0.5rem 0 0.85rem; }
+  .links { display: flex; justify-content: center; gap: 1.25rem; font-size: 0.8rem; margin-bottom: 0.85rem; }
+  .links a { color: #475569; text-decoration: none; }
+  .links a:hover { color: #0f172a; }
+  .verify { font-size: 0.7rem; color: #64748b; }
+  .contract {
+    font-family: ui-monospace, Menlo, monospace;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    padding: 0.3rem 0.55rem;
+    border-radius: 4px;
+    display: inline-block;
+    margin-top: 0.2rem;
+    font-size: 0.55rem;
+  }
+  .disclaimer { font-size: 0.55rem; color: #94a3b8; margin-top: 0.85rem; line-height: 1.5; }
+</style>
+</head>
+<body>
+  <div class="nav">
+    <img class="logo" src="onchain-matrix-logo.png" alt="Onchain Matrix">
+    <div style="display: flex; gap: 1.25rem; align-items: center;">
+      <a href="https://onchainmatrix.com/seed-access" target="_blank">Website</a>
+      <a href="https://onchainmatrix.com/seed-access" target="_blank" style="background: #0f172a; color: #fff; padding: 0.45rem 0.9rem; border-radius: 6px; font-size: 0.8rem;">Access Seed</a>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="eyebrow">BNB Chain</div>
+    <h1>Most projects spend<br>the capital they raise.</h1>
+    <div style="margin: 1.25rem 0 1.5rem; color: #64748b; font-size: 1rem;">
+      <div style="margin-bottom: 0.35rem;">Most protocols fund themselves by minting more tokens.</div>
+      <div>Early holders get diluted. There is no structural limit.</div>
+    </div>
+  </div>
+
+  <div class="section" style="padding-top: 1.5rem; padding-bottom: 1rem;">
+    <h2 style="font-family: 'Source Serif 4', Georgia, serif; font-size: clamp(2.3rem, 5.5vw, 3.1rem); font-weight: 600; letter-spacing: -0.025em; line-height: 1.08; margin-bottom: 0.75rem;">The difference</h2>
+  </div>
+
+  <div class="quote-block">
+    <div class="quote">“Owns the capital.”</div>
+    <div class="quote-attr">The productive base is protocol-owned, not merely intermediated. It is run as long-duration infrastructure.</div>
+  </div>
+
+  <div class="quote-block">
+    <div class="quote">“Treasury grows as the project matures.”</div>
+    <div class="quote-attr">Operations, security, and growth are designed to be funded from yield and protocol revenue — not by spending down treasury.</div>
+  </div>
+
+  <div class="quote-block">
+    <div class="quote">“Stablecoin returns, not token inflation.”</div>
+    <div class="quote-attr">Eligible holders can receive stablecoin airdrops funded by protocol revenue. We do not mint additional ONMX to create yield.</div>
+  </div>
+
+  <div class="quote-block">
+    <div class="quote">“Near-term circulation is ~60M for 2027.”</div>
+    <div class="quote-attr">Seed 25M + Presale 25M + TGE 10M. The rest stays locked. It is only released if needed for treasury. 1B is the ceiling, not the plan.</div>
+  </div>
+
+  <div class="quote-block">
+    <div class="quote">“Locked long-term.”</div>
+    <div class="quote-attr">72.5% locked 8 years via Magna (Kraken). Team & Advisors (5%) locked 6-month cliff + 42-month linear. Committed for the long term.</div>
+  </div>
+
+  <div class="section">
+    <h2>The RWA opportunity</h2>
+    <p>Tokenized real-world assets on public chains roughly doubled in 2026, from about $21B in January to over $40B by late November. Holders grew from under 1M to nearly 6M. Tokenized stocks alone went from $685M to over $3.6B.<grok type="render_inline_citation" citation_id="242" /></p>
+    <p>Commodities and tokenized equities are growing fast. The market is still early. Liquidity is thin. That is the opportunity.</p>
+  </div>
+
+  <div class="section">
+    <h2>AI and automation</h2>
+    <p>Treasury allocation, rebalancing, and risk monitoring are designed to run with defined rules and automated execution. The goal is consistent, disciplined capital deployment across market cycles — not discretionary decisions that change with market sentiment.</p>
+  </div>
+
+  <div class="section">
+    <h2>What this means for participants</h2>
+    <ul>
+      <li>Real yield in stablecoins, not newly minted ONMX.</li>
+      <li>Reduced dilution risk. Fixed supply, long independent vesting, majority of tokens restricted and tied to long-term treasury use.</li>
+      <li>Alignment with protocol success. Buybacks and burns from surplus revenue, plus treasury growth that supports the long-term capital base.</li>
+      <li>Exposure to a compounding treasury. Returns designed to come from productive deployment and future credit activity rather than temporary incentives.</li>
+      <li>Structured credit opportunity. As the credit layer launches, access to collateralized positions with defined terms instead of opaque or purely algorithmic risk.</li>
+    </ul>
+  </div>
+
+  <div class="footer" style="background: #fafafa; color: #0f172a; padding: 3rem 1.5rem 2rem; border-top: 1px solid #e5e7eb;">
+    <div style="display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap; margin-bottom: 2rem; text-align: left;">
+      <div>
+        <div style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #94a3b8; margin-bottom: 0.6rem;">Explore</div>
+        <a href="https://onchainmatrix.com/" target="_blank" style="display: block; color: #0f172a; text-decoration: none; font-size: 0.85rem; margin-bottom: 0.35rem;">Protocol</a>
+        <a href="https://onchainmatrix.gitbook.io/onchain-matrix" target="_blank" style="display: block; color: #0f172a; text-decoration: none; font-size: 0.85rem; margin-bottom: 0.35rem;">Tokenomics</a>
+        <a href="https://onchain-matrix.github.io/onmx-treasury-vesting/" target="_blank" style="display: block; color: #0f172a; text-decoration: none; font-size: 0.85rem;">Vesting</a>
+      </div>
+      <div>
+        <div style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #94a3b8; margin-bottom: 0.6rem;">Resources</div>
+        <a href="https://onchainmatrix.gitbook.io/onchain-matrix" target="_blank" style="display: block; color: #0f172a; text-decoration: none; font-size: 0.85rem; margin-bottom: 0.35rem;">Docs</a>
+        <a href="https://onchainmatrix.com/" target="_blank" style="display: block; color: #0f172a; text-decoration: none; font-size: 0.85rem; margin-bottom: 0.35rem;">Website</a>
+        <a href="https://onchainmatrix.com/seed-access" target="_blank" style="display: block; color: #0f172a; text-decoration: none; font-size: 0.85rem;">Access Seed</a>
+      </div>
+      <div>
+        <div style="font-size: 0.65rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #94a3b8; margin-bottom: 0.6rem;">Connect</div>
+        <a href="https://x.com/Onchain_Matrix" target="_blank" style="display: block; color: #0f172a; text-decoration: none; font-size: 0.85rem; margin-bottom: 0.35rem;">X</a>
+        <a href="https://t.me/Onchain_Matrix" target="_blank" style="display: block; color: #0f172a; text-decoration: none; font-size: 0.85rem;">Telegram</a>
+      </div>
+    </div>
+    <div style="color: #64748b; font-size: 0.65rem; margin-top: 1rem;">
+      © 2026 Onchain Matrix — All rights reserved.
+    </div>
+  </div>
+</body>
+</html>
