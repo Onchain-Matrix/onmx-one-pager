@@ -295,6 +295,145 @@
     .quotes { padding-left: 1.15rem; padding-right: 1.15rem; }
     .footer { padding-left: 1.15rem; padding-right: 1.15rem; }
   }
+
+  /* Lower-section presentation — Option 1 */
+  .stat-strip {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    margin: 0.35rem 0 1.35rem;
+    box-shadow: 0 1px 2px rgba(15,23,42,0.04), 0 8px 24px rgba(19,28,49,0.05);
+    overflow: hidden;
+  }
+  .stat {
+    padding: 1.25rem 1.2rem 1.15rem;
+    text-align: left;
+    border-right: 1px solid var(--line);
+  }
+  .stat:last-child { border-right: none; }
+  .stat-fig {
+    font-family: var(--display);
+    font-size: 1.45rem;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    line-height: 1.2;
+  }
+  .stat-label {
+    margin-top: 0.4rem;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--slate);
+  }
+  .stat-note {
+    margin-top: 0.3rem;
+    font-size: 0.72rem;
+    color: var(--muted);
+    line-height: 1.45;
+  }
+  .rwa-thesis { margin-bottom: 0; }
+
+  .ai-band {
+    width: 100%;
+    margin: 0.5rem 0 0;
+    padding: 3rem 1.5rem;
+    color: var(--ivory);
+    background-color: var(--slate);
+    background-image:
+      linear-gradient(rgba(241,245,249,0.055) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(241,245,249,0.045) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+  .ai-band-inner { max-width: 880px; margin: 0 auto; }
+  .ai-band h2 {
+    color: var(--ivory);
+    padding-bottom: 0.7rem;
+    margin-bottom: 1.35rem;
+    border-bottom: 1px solid rgba(201,168,108,0.45);
+  }
+  .ai-band-grid {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 2rem;
+    align-items: start;
+  }
+  .ai-band p { color: #D6DEE8; margin: 0; }
+  .ai-pillars { display: flex; flex-direction: column; gap: 0.7rem; padding-top: 0.1rem; }
+  .ai-pillar {
+    border-left: 2px solid var(--champagne);
+    padding: 0.45rem 0 0.45rem 0.9rem;
+  }
+  .ai-pillar-name {
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--champagne);
+  }
+  .ai-pillar-text {
+    margin-top: 0.2rem;
+    font-family: var(--display);
+    font-size: 1.12rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--ivory);
+    line-height: 1.25;
+  }
+
+  .means-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 0.85rem;
+  }
+  .means-card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    padding: 1.35rem 1.3rem 1.2rem;
+    box-shadow: 0 1px 2px rgba(15,23,42,0.04), 0 8px 24px rgba(19,28,49,0.05);
+  }
+  .means-grid .means-card:nth-child(5) { grid-column: 1 / -1; }
+  .means-num {
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    color: var(--champagne);
+    margin-bottom: 0.45rem;
+  }
+  .means-title {
+    font-family: var(--display);
+    font-size: 1.28rem;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+    color: var(--ink);
+  }
+  .means-body {
+    margin-top: 0.45rem;
+    font-size: 0.84rem;
+    color: var(--muted);
+    line-height: 1.55;
+  }
+
+  @media (max-width: 768px) {
+    .stat-strip { grid-template-columns: 1fr; }
+    .stat { border-right: none; border-bottom: 1px solid var(--line); }
+    .stat:last-child { border-bottom: none; }
+    .ai-band { padding: 2.35rem 1.25rem; }
+    .ai-band-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+    .means-grid { grid-template-columns: 1fr; }
+    .means-grid .means-card:nth-child(5) { grid-column: auto; }
+  }
+  @media (max-width: 480px) {
+    .stat-fig { font-size: 1.3rem; }
+    .ai-band { padding-left: 1.15rem; padding-right: 1.15rem; }
+  }
 </style>
 </head>
 <body>
@@ -350,24 +489,76 @@
 
   <div class="section">
     <h2>The RWA opportunity</h2>
-    <p>Tokenized real-world assets on public chains roughly doubled in 2026, from about $21B in January to over $40B by late November. Holders grew from under 1M to nearly 6M. Tokenized stocks alone went from $685M to over $3.6B.</p>
-    <p>Commodities and tokenized equities are growing fast. The market is still early. Liquidity is thin. That is the opportunity.</p>
+    <div class="stat-strip">
+      <div class="stat">
+        <div class="stat-fig">$21B → $40B+</div>
+        <div class="stat-label">Tokenized RWAs</div>
+        <div class="stat-note">From about $21B in January to over $40B by late November 2026, on public chains.</div>
+      </div>
+      <div class="stat">
+        <div class="stat-fig">&lt;1M → ~6M</div>
+        <div class="stat-label">Holders</div>
+        <div class="stat-note">Grew from under 1M to nearly 6M.</div>
+      </div>
+      <div class="stat">
+        <div class="stat-fig">$685M → $3.6B+</div>
+        <div class="stat-label">Tokenized stocks</div>
+        <div class="stat-note">From $685M to over $3.6B.</div>
+      </div>
+    </div>
+    <p>Tokenized real-world assets on public chains roughly doubled in 2026.</p>
+    <p class="rwa-thesis">Commodities and tokenized equities are growing fast. The market is still early. Liquidity is thin. That is the opportunity.</p>
   </div>
 
-  <div class="section">
-    <h2>AI and automation</h2>
-    <p>Treasury allocation, rebalancing, and risk monitoring are designed to run with defined rules and automated execution. The goal is consistent, disciplined capital deployment across market cycles — not discretionary decisions that change with market sentiment.</p>
+  <div class="ai-band">
+    <div class="ai-band-inner">
+      <h2>AI and automation</h2>
+      <div class="ai-band-grid">
+        <p>Treasury allocation, rebalancing, and risk monitoring are designed to run with defined rules and automated execution. The goal is consistent, disciplined capital deployment across market cycles — not discretionary decisions that change with market sentiment.</p>
+        <div class="ai-pillars">
+          <div class="ai-pillar">
+            <div class="ai-pillar-text">Allocation</div>
+          </div>
+          <div class="ai-pillar">
+            <div class="ai-pillar-text">Rebalancing</div>
+          </div>
+          <div class="ai-pillar">
+            <div class="ai-pillar-text">Risk monitoring</div>
+          </div>
+        </div>
+      </div>
+    </div>
   </div>
 
   <div class="section">
     <h2>What this means for participants</h2>
-    <ul>
-      <li>Real yield in stablecoins, not newly minted ONMX.</li>
-      <li>Reduced dilution risk. Fixed supply, long independent vesting, majority of tokens restricted and tied to long-term treasury use.</li>
-      <li>Alignment with protocol success. Buybacks and burns from surplus revenue, plus treasury growth that supports the long-term capital base.</li>
-      <li>Exposure to a compounding treasury. Returns designed to come from productive deployment and future credit activity rather than temporary incentives.</li>
-      <li>Structured credit opportunity. As the credit layer launches, access to collateralized positions with defined terms instead of opaque or purely algorithmic risk.</li>
-    </ul>
+    <div class="means-grid">
+      <div class="means-card">
+        <div class="means-num">01</div>
+        <div class="means-title">Real yield in stablecoins</div>
+        <div class="means-body">Not newly minted ONMX.</div>
+      </div>
+      <div class="means-card">
+        <div class="means-num">02</div>
+        <div class="means-title">Reduced dilution risk</div>
+        <div class="means-body">Fixed supply, long independent vesting, majority of tokens restricted and tied to long-term treasury use.</div>
+      </div>
+      <div class="means-card">
+        <div class="means-num">03</div>
+        <div class="means-title">Alignment with protocol success</div>
+        <div class="means-body">Buybacks and burns from surplus revenue, plus treasury growth that supports the long-term capital base.</div>
+      </div>
+      <div class="means-card">
+        <div class="means-num">04</div>
+        <div class="means-title">Exposure to a compounding treasury</div>
+        <div class="means-body">Returns designed to come from productive deployment and future credit activity rather than temporary incentives.</div>
+      </div>
+      <div class="means-card">
+        <div class="means-num">05</div>
+        <div class="means-title">Structured credit opportunity</div>
+        <div class="means-body">As the credit layer launches, access to collateralized positions with defined terms instead of opaque or purely algorithmic risk.</div>
+      </div>
+    </div>
   </div>
 
   </main>
