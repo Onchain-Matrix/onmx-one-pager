@@ -200,9 +200,100 @@
     max-width: 880px;
     letter-spacing: 0.04em;
   }
-  @media (max-width: 720px) {
-    .quotes { grid-template-columns: 1fr; }
+  @media (max-width: 768px) {
+    .nav {
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.85rem 1.2rem 0.9rem;
+      gap: 0.55rem 0.75rem;
+    }
+    .logo {
+      height: 40px;
+      width: auto;
+      max-width: min(200px, 70vw);
+      flex-shrink: 0;
+    }
+    .nav-links {
+      flex: 1 1 100%;
+      width: 100%;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.4rem 0.6rem;
+      min-width: 0;
+    }
+    .nav a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0.3rem 0.2rem;
+      white-space: nowrap;
+    }
+    .nav a.cta,
+    .cta {
+      min-height: 44px;
+      padding: 0.55rem 0.95rem !important;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .hero {
+      padding: 3.15rem 1.25rem 2.85rem;
+    }
+    .eyebrow { margin-bottom: 1rem; }
+    .eyebrow img {
+      height: 18px;
+      width: auto;
+      max-width: 100%;
+    }
+    .hero h1,
+    .section h2.difference-title {
+      font-size: clamp(2.05rem, 8vw, 2.45rem);
+    }
+    .hero-lead { font-size: 1rem; margin-top: 1.2rem; }
+
+    .section { padding: 2.15rem 1.25rem; }
+    .section-difference { padding-top: 2.35rem; padding-bottom: 1.15rem; }
+    .section h2 { font-size: 1.4rem; }
+
+    .quotes {
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+      padding: 0.15rem 1.25rem 1rem;
+    }
     .quotes .quote-block:nth-child(5) { grid-column: auto; }
+    .quote-block { padding: 1.2rem 1.15rem 1.15rem; }
+    .quote { font-size: 1.22rem; }
+
+    .footer { padding: 2.5rem 1.25rem 2.15rem; margin-top: 1.5rem; }
+    .footer-cols {
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: flex-start;
+      gap: 1.35rem;
+    }
+    .footer-label { margin-bottom: 0.25rem; }
+    .footer a {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      margin-bottom: 0;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .nav { padding: 0.8rem 1rem 0.85rem; }
+    .logo { height: 36px; }
+    .nav a { font-size: 0.78rem; }
+    .hero { padding: 2.7rem 1.15rem 2.4rem; }
+    .hero h1,
+    .section h2.difference-title {
+      font-size: clamp(1.9rem, 8.4vw, 2.2rem);
+    }
+    .section { padding: 1.9rem 1.15rem; }
+    .quotes { padding-left: 1.15rem; padding-right: 1.15rem; }
+    .footer { padding-left: 1.15rem; padding-right: 1.15rem; }
   }
 </style>
 </head>
